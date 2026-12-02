@@ -11,7 +11,7 @@ Shinyoung Kim
 Education
 ---------
 
-2021-2027 (expected)
+2021-2027
 :   **BSc, Computer Science**; Kookmin Unversity, Seoul, South Korea
 
 Experience
@@ -63,6 +63,6 @@ A framework for specifying stan models on top of Vensim system dynamics models. 
 Skills
 --------------------
 
-Programming: Go, Coq, Python, C++
+Programming: Go, Coq + Iris, Python, C/C++
 
 Language skills : Korean(native), English(Fluent)
