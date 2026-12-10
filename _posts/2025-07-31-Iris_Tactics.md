@@ -71,6 +71,9 @@ https://gitlab.mpi-sws.org/iris/iris/-/blob/master/docs/proof_mode.md
 - `iUnfold def in "H"`: perform `unfold def` in iris hypothesis `H`
 - `iSimpl in "H"`. perform simpl in "H". Same as `iEval (simpl) in "H"`.
 
+## ssreflect stuff
+- `rewrite {1}X`:equal to `rewrite X at 1` (rewrite just the first occurance)
+
 ## Heaplang tactics
 https://gitlab.mpi-sws.org/iris/iris/-/blob/master/docs/heap_lang.md
 
