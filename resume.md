@@ -14,7 +14,7 @@ Education
 2027.3 ~ 
 :   **MSc, Computer Science**; Yonsei University, Seoul, South Korea
 <br>
-<br>
+<br> \  
 
 2021.3 ~ 2027.2
 :   **BSc, Computer Science**; Kookmin University, Seoul, South Korea
