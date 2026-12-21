@@ -12,10 +12,10 @@ Education
 ---------
 
 2027.3 ~ 
-    **MSc, Computer Science**; Yonsei University, Seoul, South Korea
+:   **MSc, Computer Science**; Yonsei University, Seoul, South Korea
 
 2021.3 ~ 2027.2
-:   **BSc, Computer Science**; Kookmin Unversity, Seoul, South Korea
+:   **BSc, Computer Science**; Kookmin University, Seoul, South Korea
 
 Experience
 ----------
