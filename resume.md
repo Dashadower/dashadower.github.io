@@ -14,6 +14,7 @@ Education
 2027.3 ~ 
 :   **MSc, Computer Science**; Yonsei University, Seoul, South Korea
 <br>
+<br>
 
 2021.3 ~ 2027.2
 :   **BSc, Computer Science**; Kookmin University, Seoul, South Korea
@@ -24,7 +25,7 @@ Experience
 
   Undergraduate research intern at FCAI lab, Yonsei University. Worked on deductive formal verification using Coq and Iris. 
 
-* **Winter Research Program on Modular Stan** 2022.1 ~ 2022~.3
+* **Winter Research Program on Modular Stan** 2022.1 ~ 2022.3
  
   Worked on developing algorithms that can explore a network of models written in Modular Stan. Wrote Haskell code to extend the modular stan library and presented our results to a research seminar @ Columbia University and Stan devs. [slides](https://docs.google.com/presentation/d/1bMklK6OOARYEEfbHfH9MbOip8qJHcM6de22lvodDFDQ/edit?usp=sharing)
 
