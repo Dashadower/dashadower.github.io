@@ -13,6 +13,7 @@ Education
 
 2027.3 ~ 
 :   **MSc, Computer Science**; Yonsei University, Seoul, South Korea
+<br>
 
 2021.3 ~ 2027.2
 :   **BSc, Computer Science**; Kookmin University, Seoul, South Korea
@@ -20,6 +21,7 @@ Education
 Experience
 ----------
 * **Undergraduate Research Intern** 2025.7 ~ 2027.2
+
   Undergraduate research intern at FCAI lab, Yonsei University. Worked on deductive formal verification using Coq and Iris. 
 
 * **Winter Research Program on Modular Stan** 2022.1 ~ 2022~.3
