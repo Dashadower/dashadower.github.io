@@ -11,24 +11,30 @@ Shinyoung Kim
 Education
 ---------
 
-2021-2027
+2027.3 ~ 
+    **MSc, Computer Science**; Yonsei University, Seoul, South Korea
+
+2021.3 ~ 2027.2
 :   **BSc, Computer Science**; Kookmin Unversity, Seoul, South Korea
 
 Experience
 ----------
-* **Winter Research Program on Modular Stan** 2022 Jan.-2022-March
+* **Undergraduate Research Intern** 2025.7 ~ 2027.2
+  Undergraduate research intern at FCAI lab, Yonsei University. Worked on deductive formal verification using Coq and Iris. 
+
+* **Winter Research Program on Modular Stan** 2022.1 ~ 2022~.3
  
   Worked on developing algorithms that can explore a network of models written in Modular Stan. Wrote Haskell code to extend the modular stan library and presented our results to a research seminar @ Columbia University and Stan devs. [slides](https://docs.google.com/presentation/d/1bMklK6OOARYEEfbHfH9MbOip8qJHcM6de22lvodDFDQ/edit?usp=sharing)
 
-* **Stan Development Team (Stan, <https://mc-stan.org/>)** - Development Team Member, 2020 Nov.-2022
+* **Stan Development Team (Stan, <https://mc-stan.org/>)** - Development Team Member, 2020.11 ~ 2022
   
   Implemented automatic differentiation variational inference algorithms for Bayesian inference in Stan with multiple collaborators using C++. Other minor contributions, such as new math functions for the Stan Math Library and interface improvements have been submitted and merged. As part of the Stan community helped organize a community session and seminar on Simulation Based Calibration for 100 participants, successfully running a tutorial session and lectures.
 
-* **NextOpt** - Software Developer,  2020 Jan.-2022
+* **NextOpt** - Software Developer,  2020.1 ~ 2022
 
   Implemented and deployed a quantity forecast service based on Bayesian seasonal forecasting models. I worked with 4 other software developers and data scientists to create and develop purpose-specific forecast models employing various tools such as stepwise selection, FBProphet, and Stan.
 
-* **Software Maestro (<https://www.swmaestro.org/>)** - Participant, 2019 June-2019 Dec.
+* **Software Maestro (<https://www.swmaestro.org/>)** - Participant, 2019.6 ~ 2019.12
   
   Participated in Government funded software development program, where I was part of a team which developed a video processing framework for online game footage. I utilized video processing and statistical analysis to provide automated coaching tips to players.
 

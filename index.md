@@ -2,8 +2,8 @@
 layout: page
 ---
 
-Hi. I'm a compsci undergrad at Kookmin University. My primary research topic is deductive formal verification, but I'm broadly interested in PL theory as a whole.
+I'm an incoming M.S. student in the FCAI lab at Yonsei University. I've been an intern there since July 2025. Previously I was a compsci undergrad at Kookmin University. 
 
-I have a "blog" which more or less acts as notes for myself. Take a look to get an idea of what stuff I'm working on at the moment.
+My primary research topic is deductive formal verification. But I'm broadly interested in PL theory as a whole.
 
 You can check out my CV [here](/resume)
